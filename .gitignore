@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+01_Raw_Data/
+02_Cleaned_Data/
+03_Excel/*.xlsx
+*.pbix
+**/dim_customer_cluster.csv
+**/*assignments.csv

@@ -1,0 +1,5 @@
+Research Question,Statistical Test,Sample Size,P-value,Effect Size,Adjusted P-value,Conclusion
+Weekday vs Weekend Steps,Paired t-test,35,0.639200651351797,0.07996000593464359,1.0,Not Statistically Significant
+Steps vs Sleep Duration (Pearson),Pearson Correlation,24,0.25500880285322847,-0.24178733380270181,1.0,Not Statistically Significant
+Steps vs Sleep Duration (Spearman),Spearman Correlation,24,0.2900074275938714,-0.2252173913043478,1.0,Not Statistically Significant
+Activity vs Sleep Efficiency,Wilcoxon Signed-Rank,23,0.4274179935455322,-0.1956521739130435,1.0,Not Statistically Significant

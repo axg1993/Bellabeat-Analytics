@@ -1,0 +1,6 @@
+Insight_ID,Category,Finding,Evidence,Recommendation,Priority,Success_KPI
+INS001,Activity Engagement,48.57% of users belong to the low-activity segment.,"4,286 daily steps; 5.74% goal achievement",Introduce personalized incremental activity goals.,High,Step goal achievement rate
+INS002,Feature Adoption,Sleep tracking coverage varies substantially across segments.,"Cluster coverage: 10%, 86%, and 6%",Test sleep tracking onboarding and cross-feature campaigns.,High,Sleep tracking adoption rate
+INS003,Notification Strategy,No statistically significant weekday-weekend activity difference.,p = 0.6392; Cohen's dz = 0.08,Test personalized notification schedules.,Medium,Notification engagement rate
+INS004,Sleep Analytics,No significant association between steps and sleep duration.,Pearson r = -0.2418; p = 0.2550,Investigate multidimensional sleep recommendations.,Medium,Sleep feature engagement
+INS005,Customer Segmentation,Three exploratory behavioral segments were identified.,35 users; silhouette score approximately 0.44,Test segment-specific marketing campaigns.,High,Segment-level campaign conversion
